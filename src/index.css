@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  border-radius: 0 !important;
+}
+
+body {
+  font-family: 'Roboto Mono', 'Courier New', monospace;
+  background-color: #000000;
+  color: #ff9900;
+}
+
+input, textarea, button {
+  font-family: 'Roboto Mono', 'Courier New', monospace;
+}
+
+button:focus, input:focus, textarea:focus {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff9900;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff00;
+}
